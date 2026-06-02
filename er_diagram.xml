@@ -1,0 +1,140 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Spotify ER Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ENTITIES -->
+        <mxCell id="artist" value="ARTIST" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="140" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="album" value="ALBUM" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="330" y="100" width="140" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="song" value="SONG" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="140" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="stream" value="STREAMING_STATS" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="880" y="100" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- RELATIONSHIPS -->
+        <mxCell id="rel1" value="CREATES" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="100" width="80" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="rel2" value="CONTAINS" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="100" width="80" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="rel3" value="HAS" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="100" width="80" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ARTIST ATTRIBUTES -->
+        <mxCell id="a1" value="artist_id (PK)" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="a2" value="artist_name" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="260" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="a3" value="country" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="320" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="a4" value="debut_year" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="380" width="160" height="40"/>
+        </mxCell>
+
+        <!-- ALBUM ATTRIBUTES -->
+        <mxCell id="b1" value="album_id (PK)" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="200" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="b2" value="album_name" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="260" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="b3" value="release_year" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="320" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="b4" value="artist_id (FK)" style="ellipse;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="380" width="160" height="40"/>
+        </mxCell>
+
+        <!-- SONG ATTRIBUTES -->
+        <mxCell id="c1" value="song_id (PK)" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="200" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="c2" value="title" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="260" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="c3" value="duration" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="320" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="c4" value="genre" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="380" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="c5" value="popularity_score" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="440" width="180" height="40"/>
+        </mxCell>
+        <mxCell id="c6" value="album_id (FK)" style="ellipse;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="500" width="160" height="40"/>
+        </mxCell>
+
+        <!-- STREAMING ATTRIBUTES -->
+        <mxCell id="d1" value="stat_id (PK)" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="200" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="d2" value="song_id (FK)" style="ellipse;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="260" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="d3" value="total_streams" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="320" width="180" height="40"/>
+        </mxCell>
+        <mxCell id="d4" value="likes" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="380" width="160" height="40"/>
+        </mxCell>
+        <mxCell id="d5" value="chart_rank" style="ellipse;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="440" width="160" height="40"/>
+        </mxCell>
+
+        <!-- RELATION LINKS -->
+        <mxCell edge="1" source="artist" target="rel1" parent="1"/>
+        <mxCell edge="1" source="rel1" target="album" parent="1"/>
+
+        <mxCell edge="1" source="album" target="rel2" parent="1"/>
+        <mxCell edge="1" source="rel2" target="song" parent="1"/>
+
+        <mxCell edge="1" source="song" target="rel3" parent="1"/>
+        <mxCell edge="1" source="rel3" target="stream" parent="1"/>
+
+        <!-- ATTRIBUTE LINKS -->
+        <mxCell edge="1" source="artist" target="a1" parent="1"/>
+        <mxCell edge="1" source="artist" target="a2" parent="1"/>
+        <mxCell edge="1" source="artist" target="a3" parent="1"/>
+        <mxCell edge="1" source="artist" target="a4" parent="1"/>
+
+        <mxCell edge="1" source="album" target="b1" parent="1"/>
+        <mxCell edge="1" source="album" target="b2" parent="1"/>
+        <mxCell edge="1" source="album" target="b3" parent="1"/>
+        <mxCell edge="1" source="album" target="b4" parent="1"/>
+
+        <mxCell edge="1" source="song" target="c1" parent="1"/>
+        <mxCell edge="1" source="song" target="c2" parent="1"/>
+        <mxCell edge="1" source="song" target="c3" parent="1"/>
+        <mxCell edge="1" source="song" target="c4" parent="1"/>
+        <mxCell edge="1" source="song" target="c5" parent="1"/>
+        <mxCell edge="1" source="song" target="c6" parent="1"/>
+
+        <mxCell edge="1" source="stream" target="d1" parent="1"/>
+        <mxCell edge="1" source="stream" target="d2" parent="1"/>
+        <mxCell edge="1" source="stream" target="d3" parent="1"/>
+        <mxCell edge="1" source="stream" target="d4" parent="1"/>
+        <mxCell edge="1" source="stream" target="d5" parent="1"/>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ER">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ENTITIES -->
+        <mxCell id="artist" value="ARTIST" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="album" value="ALBUM" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="50" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="song" value="SONG" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="50" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="stream" value="STREAMING_STATS" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="50" width="180" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- RELATIONSHIPS -->
+        <mxCell id="r1" value="CREATES" style="rhombus;html=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="50" width="60" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r2" value="CONTAINS" style="rhombus;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="50" width="60" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="r3" value="HAS" style="rhombus;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="50" width="60" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- SIMPLE ATTRIBUTES (GROUPED TEXT FOR STABILITY) -->
+
+        <mxCell id="a_attr" value="artist_id (PK)&#xa;artist_name&#xa;country&#xa;debut_year"
+        style="text;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="150" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="b_attr" value="album_id (PK)&#xa;album_name&#xa;release_year&#xa;artist_id (FK)"
+        style="text;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="120" width="150" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="c_attr" value="song_id (PK)&#xa;title&#xa;duration&#xa;genre&#xa;popularity_score&#xa;album_id (FK)"
+        style="text;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="120" width="180" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="d_attr" value="stat_id (PK)&#xa;song_id (FK)&#xa;total_streams&#xa;likes&#xa;chart_rank"
+        style="text;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="120" width="180" height="120" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
